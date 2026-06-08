@@ -2,15 +2,15 @@ schema_version: 1
 
 context:
   name: azure-mgmt-imagebuilder
-  version: 1.4.0
+  version: "2.0.0"
 
 package:
   name: ${{ name|lower }}
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/azure-mgmt-imagebuilder-${{ version }}.tar.gz
-  sha256: e6c2d573abef26222fc14491803d4cb01f86fc61292d4cf7c4729eb4bae4891c
+  url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
+  sha256: e2b12dcd024cd55edf231a9ebc2645afc466a3b2e6cc8779fa161956fb86875f
 
 build:
   number: 0
